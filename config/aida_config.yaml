@@ -1,0 +1,25 @@
+agents:
+  desktop_agent:
+    auto_organize_downloads: true
+    default_organization_path: ''
+    file_extensions_override: {}
+    temp_directories: []
+  email_agent:
+    batch_size: 100
+    confidence_threshold: 0.8
+    model_path: data/email_classifier.pkl
+    supported_formats:
+    - json
+    - eml
+  knowledge_agent:
+    database_path: data/knowledge.db
+    enable_caching: true
+    fuzzy_match_threshold: 0.7
+    max_query_results: 10
+system:
+  auto_cleanup_enabled: false
+  cleanup_schedule: daily
+  config_directory: config
+  data_directory: data
+  log_level: INFO
+  max_file_size_mb: 1000

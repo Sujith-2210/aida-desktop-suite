@@ -1,0 +1,19 @@
+# AIDA Desktop Assistant Suite Dependencies
+
+# Core dependencies
+PyYAML>=6.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# GUI framework
+tkinter  # Usually included with Python
+
+# Database
+sqlite3  # Included with Python
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0

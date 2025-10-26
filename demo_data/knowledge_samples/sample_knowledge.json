@@ -1,0 +1,92 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "answer": "To reset your password: 1. Go to the login page 2. Click 'Forgot Password' 3. Enter your email address 4. Check your email for reset instructions 5. Follow the link and create a new password. Make sure your new password is at least 8 characters long and includes uppercase, lowercase, numbers, and special characters.",
+    "category": "IT Support",
+    "keywords": ["password", "reset", "login", "security", "account"]
+  },
+  {
+    "question": "What is the company vacation policy?",
+    "answer": "Our vacation policy provides: - 15 days PTO for employees with 0-2 years of service - 20 days PTO for employees with 3-5 years of service - 25 days PTO for employees with 6+ years of service. Vacation requests must be submitted at least 2 weeks in advance through the HR portal. Unused vacation days can be carried over up to 5 days into the next year.",
+    "category": "HR Policies",
+    "keywords": ["vacation", "PTO", "time off", "policy", "benefits"]
+  },
+  {
+    "question": "How do I submit an expense report?",
+    "answer": "To submit an expense report: 1. Log into the employee portal 2. Navigate to 'Expense Reports' 3. Click 'New Report' 4. Add expense items with receipts 5. Select appropriate expense categories 6. Submit for manager approval. Reports must be submitted within 30 days of the expense date. Receipts are required for all expenses over $25.",
+    "category": "Finance",
+    "keywords": ["expense", "report", "reimbursement", "receipts", "finance"]
+  },
+  {
+    "question": "What are the office hours?",
+    "answer": "Our standard office hours are Monday through Friday, 9:00 AM to 5:00 PM. The office is closed on weekends and federal holidays. For employees working remotely, core collaboration hours are 10:00 AM to 3:00 PM when all team members should be available for meetings and communication.",
+    "category": "General Info",
+    "keywords": ["office hours", "schedule", "working hours", "remote work"]
+  },
+  {
+    "question": "How do I access the VPN?",
+    "answer": "To connect to the company VPN: 1. Download the VPN client from the IT portal 2. Install the software on your device 3. Use your company credentials to log in 4. Select the appropriate server location 5. Click connect. For troubleshooting, contact IT support at ext. 1234. VPN access is required for all remote work and accessing internal systems.",
+    "category": "IT Support",
+    "keywords": ["VPN", "remote access", "network", "security", "connection"]
+  },
+  {
+    "question": "Where is the break room?",
+    "answer": "The main break room is located on the 2nd floor, next to the elevator bank. It's equipped with: - Refrigerator and microwave - Coffee machine and water cooler - Tables and seating for 12 people - Vending machines for snacks. There's also a smaller break area on the 4th floor near the conference rooms.",
+    "category": "Office Layout",
+    "keywords": ["break room", "kitchen", "coffee", "location", "facilities"]
+  },
+  {
+    "question": "How do I book a conference room?",
+    "answer": "Conference rooms can be booked through: 1. Outlook calendar - search for room availability 2. The room booking system on the intranet 3. The mobile app 'RoomFinder'. Rooms should be booked at least 24 hours in advance. All rooms have video conferencing capabilities. For technical support during meetings, call ext. 5678.",
+    "category": "Office Resources",
+    "keywords": ["conference room", "meeting", "booking", "reservation", "calendar"]
+  },
+  {
+    "question": "What is the dress code policy?",
+    "answer": "Our dress code is business casual: - Acceptable: Khakis, dress pants, polo shirts, blouses, sweaters, dress shoes - Not acceptable: Shorts, flip-flops, tank tops, ripped jeans, athletic wear - Fridays are casual dress days - Client-facing roles may require business formal attire. When in doubt, err on the side of being more formal.",
+    "category": "HR Policies",
+    "keywords": ["dress code", "attire", "clothing", "professional", "policy"]
+  },
+  {
+    "question": "How do I report a technical issue?",
+    "answer": "To report technical issues: 1. Submit a ticket through the IT Help Desk portal 2. Call the IT support hotline at ext. 1234 3. Email support@company.com with details. Include: - Description of the problem - Steps you've already tried - Your computer/device information - Screenshots if applicable. Priority levels: Critical (system down), High (major functionality affected), Medium (minor issues), Low (enhancement requests).",
+    "category": "IT Support",
+    "keywords": ["technical issue", "IT support", "help desk", "troubleshooting", "ticket"]
+  },
+  {
+    "question": "What health insurance options are available?",
+    "answer": "We offer three health insurance plans: 1. Basic Plan - Lower premium, higher deductible ($2,000) 2. Standard Plan - Moderate premium and deductible ($1,000) 3. Premium Plan - Higher premium, lower deductible ($500). All plans include: - Preventive care coverage - Prescription drug benefits - Mental health services - Dental and vision add-ons available. Open enrollment is in November. Contact HR for detailed plan comparisons.",
+    "category": "Benefits",
+    "keywords": ["health insurance", "benefits", "medical", "coverage", "enrollment"]
+  },
+  {
+    "question": "How do I update my emergency contact information?",
+    "answer": "To update emergency contacts: 1. Log into the employee self-service portal 2. Go to 'Personal Information' 3. Select 'Emergency Contacts' 4. Add, edit, or remove contacts as needed 5. Save changes. You can list up to 3 emergency contacts. Include their relationship to you and multiple phone numbers if available. This information is confidential and only used in emergencies.",
+    "category": "HR Information",
+    "keywords": ["emergency contact", "personal information", "update", "employee portal"]
+  },
+  {
+    "question": "What is the remote work policy?",
+    "answer": "Remote work guidelines: - Eligible employees can work remotely up to 3 days per week - Must maintain core hours (10 AM - 3 PM) for team collaboration - Home office must meet ergonomic and security standards - Regular check-ins with manager required - Some roles require on-site presence for specific tasks. Remote work agreements must be approved by your manager and HR.",
+    "category": "HR Policies",
+    "keywords": ["remote work", "work from home", "policy", "flexibility", "hybrid"]
+  },
+  {
+    "question": "How do I access my pay stubs?",
+    "answer": "Pay stubs are available through: 1. Employee self-service portal under 'Payroll' 2. Mobile app 'MyPayroll' 3. Automatic email delivery (if opted in). Pay stubs are posted by 5 PM on the day before payday. You can view current and historical pay stubs, tax documents, and update direct deposit information. For payroll questions, contact HR at ext. 4567.",
+    "category": "Payroll",
+    "keywords": ["pay stub", "payroll", "salary", "wages", "direct deposit"]
+  },
+  {
+    "question": "What training programs are available?",
+    "answer": "Professional development opportunities include: - LinkedIn Learning access for all employees - Monthly lunch-and-learn sessions - Annual conference attendance (budget permitting) - Internal mentorship program - Skills-based workshops quarterly - Leadership development track for managers. Training requests should be discussed with your manager and submitted through the HR portal.",
+    "category": "Professional Development",
+    "keywords": ["training", "development", "learning", "skills", "education"]
+  },
+  {
+    "question": "How do I request time off?",
+    "answer": "Time off requests: 1. Submit through the employee portal under 'Time Off' 2. Select request type (vacation, sick, personal) 3. Choose dates and provide reason if required 4. Submit for manager approval. Vacation requests need 2 weeks notice, sick leave can be used immediately. Check your available balance before requesting. Approved requests will appear on your calendar automatically.",
+    "category": "HR Policies",
+    "keywords": ["time off", "vacation", "sick leave", "PTO", "request"]
+  }
+]

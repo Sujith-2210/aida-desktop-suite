@@ -1,0 +1,158 @@
+[
+  {
+    "id": "email_001",
+    "subject": "Quarterly Sales Report - Q3 2024",
+    "sender": "sarah.johnson@company.com",
+    "recipient": "team@company.com",
+    "content": "Hi Team, Please find attached the quarterly sales report for Q3 2024. We've exceeded our targets by 15% this quarter. Key highlights: - Revenue increased by 22% compared to Q2 - New customer acquisition up 18% - Customer retention rate at 94% Let's schedule a meeting to discuss the Q4 strategy. Best regards, Sarah",
+    "timestamp": "2024-10-15T09:30:00Z",
+    "metadata": {
+      "category": "Work",
+      "priority": "High",
+      "has_attachments": true
+    }
+  },
+  {
+    "id": "email_002",
+    "subject": "Team Building Event - Save the Date!",
+    "sender": "hr@company.com",
+    "recipient": "all-staff@company.com",
+    "content": "Dear Team, We're excited to announce our annual team building event! Date: November 15th, 2024 Time: 10:00 AM - 4:00 PM Location: Riverside Park Activities include: - Team challenges - BBQ lunch - Awards ceremony Please RSVP by November 1st. Looking forward to seeing everyone there! HR Team",
+    "timestamp": "2024-10-14T14:20:00Z",
+    "metadata": {
+      "category": "Work",
+      "priority": "Medium",
+      "has_attachments": false
+    }
+  },
+  {
+    "id": "email_003",
+    "subject": "Your Monthly Bank Statement is Ready",
+    "sender": "noreply@firstnationalbank.com",
+    "recipient": "customer@email.com",
+    "content": "Dear Valued Customer, Your monthly bank statement for October 2024 is now available. Account Summary: - Beginning Balance: $2,450.00 - Total Deposits: $3,200.00 - Total Withdrawals: $1,890.00 - Ending Balance: $3,760.00 You can view your complete statement by logging into your online banking account. If you have any questions, please contact us at 1-800-BANK-123. Thank you for banking with us. First National Bank",
+    "timestamp": "2024-10-13T08:00:00Z",
+    "metadata": {
+      "category": "Finance",
+      "priority": "Medium",
+      "has_attachments": true
+    }
+  },
+  {
+    "id": "email_004",
+    "subject": "Invoice #INV-2024-1087 - Payment Due",
+    "sender": "billing@techservices.com",
+    "recipient": "accounts@company.com",
+    "content": "Dear Customer, This is a reminder that Invoice #INV-2024-1087 is due for payment. Invoice Details: - Invoice Date: September 30, 2024 - Due Date: October 30, 2024 - Amount Due: $1,250.00 - Services: Cloud hosting and maintenance Payment can be made online at our customer portal or by check. Please remit payment within 5 business days to avoid late fees. Thank you for your business. Tech Services Billing Department",
+    "timestamp": "2024-10-12T16:45:00Z",
+    "metadata": {
+      "category": "Finance",
+      "priority": "High",
+      "has_attachments": true
+    }
+  },
+  {
+    "id": "email_005",
+    "subject": "🎉 50% OFF Everything - Limited Time Offer!",
+    "sender": "deals@fashionstore.com",
+    "recipient": "subscriber@email.com",
+    "content": "FLASH SALE ALERT! 🛍️ Don't miss out on our biggest sale of the year! 50% OFF EVERYTHING - No exclusions! ✨ New arrivals ✨ Designer brands ✨ Accessories ✨ Shoes Use code: FLASH50 at checkout Valid until midnight tonight! Shop now: www.fashionstore.com/sale Free shipping on orders over $75! Follow us on social media for more exclusive deals. Happy shopping! Fashion Store Team",
+    "timestamp": "2024-10-11T12:30:00Z",
+    "metadata": {
+      "category": "Promotions",
+      "priority": "Low",
+      "has_attachments": false
+    }
+  },
+  {
+    "id": "email_006",
+    "subject": "Weekly Newsletter - Tech Trends & Tips",
+    "sender": "newsletter@techblog.com",
+    "recipient": "subscriber@email.com",
+    "content": "This Week in Tech 📱 Top Stories: 1. AI Revolution: New breakthrough in machine learning 2. Cybersecurity Alert: Latest threats and how to protect yourself 3. Gadget Review: The newest smartphone that's changing everything Featured Article: 'The Future of Remote Work: Tools and Technologies' Upcoming Events: - Virtual Tech Conference - October 25th - Webinar: 'AI in Business' - October 28th Thanks for reading! Tech Blog Team",
+    "timestamp": "2024-10-10T09:00:00Z",
+    "metadata": {
+      "category": "Promotions",
+      "priority": "Low",
+      "has_attachments": false
+    }
+  },
+  {
+    "id": "email_007",
+    "subject": "Happy Birthday! 🎂",
+    "sender": "mom@family.com",
+    "recipient": "you@email.com",
+    "content": "Happy Birthday, sweetheart! 🎉 I can't believe another year has gone by so quickly. I hope your special day is filled with joy, laughter, and all your favorite things. We're so proud of everything you've accomplished this year. Can't wait to celebrate with you this weekend! I made your favorite cake and invited the whole family. Love you so much! Mom ❤️ P.S. Your gift is hidden in the usual place 😉",
+    "timestamp": "2024-10-09T07:15:00Z",
+    "metadata": {
+      "category": "Personal",
+      "priority": "High",
+      "has_attachments": false
+    }
+  },
+  {
+    "id": "email_008",
+    "subject": "Weekend Plans?",
+    "sender": "alex.friend@email.com",
+    "recipient": "you@email.com",
+    "content": "Hey! Hope you're having a great week! Any plans for the weekend? I was thinking we could: - Check out that new restaurant downtown - Go hiking at the state park - Have a movie marathon at my place Let me know what sounds good to you! Also, did you see the photos from last weekend's trip? They turned out amazing! Talk soon, Alex",
+    "timestamp": "2024-10-08T18:30:00Z",
+    "metadata": {
+      "category": "Personal",
+      "priority": "Medium",
+      "has_attachments": false
+    }
+  },
+  {
+    "id": "email_009",
+    "subject": "URGENT: Verify Your Account Now!",
+    "sender": "security@suspicious-bank.net",
+    "recipient": "you@email.com",
+    "content": "IMMEDIATE ACTION REQUIRED! Your account has been temporarily suspended due to suspicious activity. To reactivate your account, click the link below and verify your information: [SUSPICIOUS LINK REMOVED] Failure to verify within 24 hours will result in permanent account closure. This is an automated message from our security department. DO NOT REPLY to this email. 'Customer Service'",
+    "timestamp": "2024-10-07T23:45:00Z",
+    "metadata": {
+      "category": "Spam",
+      "priority": "Low",
+      "has_attachments": false
+    }
+  },
+  {
+    "id": "email_010",
+    "subject": "You've Won $1,000,000! Claim Now!",
+    "sender": "winner@lottery-scam.com",
+    "recipient": "you@email.com",
+    "content": "CONGRATULATIONS!!! You have been selected as the winner of our international lottery! Prize amount: $1,000,000 USD To claim your prize, send us: - Full name - Address - Phone number - Bank account details Reply immediately as this offer expires in 48 hours! This is 100% legitimate and guaranteed! Lottery Commission (Definitely Not a Scam)",
+    "timestamp": "2024-10-06T15:20:00Z",
+    "metadata": {
+      "category": "Spam",
+      "priority": "Low",
+      "has_attachments": false
+    }
+  },
+  {
+    "id": "email_011",
+    "subject": "Project Milestone Update - Phase 2 Complete",
+    "sender": "project.manager@company.com",
+    "recipient": "development-team@company.com",
+    "content": "Team, Great news! We've successfully completed Phase 2 of the project ahead of schedule. Achievements: ✅ Database migration completed ✅ API endpoints implemented ✅ User authentication system deployed ✅ Initial testing phase passed Next Steps: - Begin Phase 3 development - User interface design review - Performance optimization - Security audit scheduled for next week Thanks to everyone for the hard work and dedication! Project Manager",
+    "timestamp": "2024-10-05T11:00:00Z",
+    "metadata": {
+      "category": "Work",
+      "priority": "Medium",
+      "has_attachments": true
+    }
+  },
+  {
+    "id": "email_012",
+    "subject": "Credit Card Statement - October 2024",
+    "sender": "statements@creditcard.com",
+    "recipient": "cardholder@email.com",
+    "content": "Your October 2024 credit card statement is now available. Statement Summary: - Previous Balance: $1,245.67 - Payments: $1,245.67 - New Purchases: $892.34 - Current Balance: $892.34 - Minimum Payment Due: $25.00 - Payment Due Date: November 15, 2024 Recent Transactions: - Gas Station: $45.00 - Grocery Store: $127.89 - Online Shopping: $234.56 - Restaurant: $89.23 View full statement online or contact customer service. Credit Card Services",
+    "timestamp": "2024-10-04T06:00:00Z",
+    "metadata": {
+      "category": "Finance",
+      "priority": "Medium",
+      "has_attachments": true
+    }
+  }
+]
