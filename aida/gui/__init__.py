@@ -12,11 +12,11 @@ from .email_tab import EmailSortingTab
 from .settings_dialog import show_settings_dialog
 
 __all__ = [
-    'ControlPanel', 
-    'start_control_panel',
-    'BaseTab',
-    'DesktopAutomationTab',
-    'KnowledgeBaseTab', 
-    'EmailSortingTab',
-    'show_settings_dialog'
+    "ControlPanel",
+    "start_control_panel",
+    "BaseTab",
+    "DesktopAutomationTab",
+    "KnowledgeBaseTab",
+    "EmailSortingTab",
+    "show_settings_dialog",
 ]
